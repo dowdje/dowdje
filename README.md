@@ -9,4 +9,4 @@ AI product engineer and PM in Austin. Ten years building web products as enginee
 - **Dubdai** (since Nov 2026). My own lab where AI agents build and ship small products under rules enforced by code. Example: [Queue Up](https://dubdai.com/queue-up/), a daily puzzle.
 - **Before AI:** early engineer at Maisonette through its Series A (Rails, React), then product manager there; senior PM for gifting and B2B at Nuts.com.
 
-**Work you can open:** [dubdai.com/jacob](https://dubdai.com/jacob/)
+**Work you can open:** [dubdai.com/jacob](https://dubdai.com/jacob/) · Writing: [What 154 paired tests taught me](https://dubdai.com/jacob/writing/154-paired-tests/)
